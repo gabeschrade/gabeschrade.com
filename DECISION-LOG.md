@@ -13,3 +13,5 @@ Decisions about this site, oldest first, with a line for each push and deploy.
 Published:
 - 2026-12-20 15:35 EST: first push; GitHub Pages turned on (branch `main`, folder `/docs`).
 - 2026-12-20 15:49 EST: custom domain gabeschrade.com added (`docs/CNAME`).
+- 2026-12-20 15:53 EST: DNS moved: gabeschrade.com now points to GitHub Pages' four addresses, and www is an alias of gabeschrade.github.io. GitHub's HTTPS certificate is pending until its DNS check sees the change.
+- 2026-12-20 16:00 EST: a test file under `docs/.well-known/acme-challenge/` was published and removed (commits `904eb49` and `9b72ba4`), to test how certificate checks reach the site while DNS changes.
